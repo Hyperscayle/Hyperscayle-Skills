@@ -1,5 +1,7 @@
 # Owner Handle Matcher
 
+> **Goal:** Matches CRM owners to chat handles by email.
+
 When a deal goes stale or a rep is on the hook for an alert, someone has to know who the owner is in
 Teams or Slack. Most teams keep that map in their heads, so the gaps show up when the alert goes
 nowhere.
