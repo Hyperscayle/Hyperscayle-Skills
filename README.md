@@ -63,6 +63,7 @@ act as tests.
 | [outbound-inbound-ops-notes](outbound-inbound-ops-notes) | Writes down your outbound and inbound process from your notes or a lead export, so you can see what is stated, what is missing and what disagrees. |
 | [ai-gtm-call-insights-notes](ai-gtm-call-insights-notes) | Writes down how your team uses AI in go-to-market and call insights from your notes or a call export, so you can see what is stated, what is missing and what disagrees. |
 | [warehouse-data-architecture-notes](warehouse-data-architecture-notes) | Writes down how your team's warehouse-based data architecture works from your notes or a table export, so you can see what is stated, what is missing and what disagrees. |
+| [revenue-finance-notes](revenue-finance-notes) | Writes down how your team reads revenue and responds when it slips from your notes or a report export, so you can see what is stated, what is missing and what disagrees. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
