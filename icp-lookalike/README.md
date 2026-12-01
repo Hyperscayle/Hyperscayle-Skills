@@ -1,5 +1,7 @@
 # ICP Lookalike
 
+> **Goal:** Checks companies against an ideal client profile you state.
+
 Most company lists, whether from the CRM, a purchased list or an event, are full of accounts you
 would never sell to. Nobody checks the list against the profile before the team starts working it.
 
