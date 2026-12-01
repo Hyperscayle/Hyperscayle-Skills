@@ -1,0 +1,1 @@
+Larkfield Software plans on a calendar year. Our revenue target for 2027 is 12 million dollars. The plan assumes renewals stay steady and new business grows. The plan is built each October and reviewed every quarter. The CRO owns the plan. Our deal types are New Business and Renewal.

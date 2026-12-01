@@ -50,6 +50,7 @@ act as tests.
 | [icp-builder](icp-builder) | Writes down your ideal client profile as you state it: target industries, company size, regions, buyer roles, buying triggers and exclusions, plus the industries that appear in a company export. |
 | [positioning-messaging](positioning-messaging) | Writes down your positioning as you state it: value proposition, target audience, differentiators, proof points, messaging pillars and named competitors, plus the competitors that appear in a deal export. |
 | [sales-methodology-qualification](sales-methodology-qualification) | Writes down your sales methodology and qualification gates as you state them: methodology, qualification criteria, stage exit gates, handoff rules, disqualification rules and named stages, plus the stages that appear in a deal export. |
+| [annual-revenue-planning](annual-revenue-planning) | Writes down your annual and revenue planning as you state it: planning period, revenue target, planning assumptions, planning process, plan owners and named deal types, plus the deal types that appear in a deal export. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
