@@ -1,5 +1,7 @@
 # Metrics Dictionary
 
+> **Goal:** Writes your metric definitions down in one place: where they live, how each is calculated, who owns them and how they change.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a planning document or
 a field list export, and it returns one filled `metrics_dictionary` block: the metrics your team defines,
 where the definitions live, how each is calculated, who owns the dictionary, how a definition is changed
