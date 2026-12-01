@@ -1,5 +1,7 @@
 # Shared GTM Context
 
+> **Goal:** Turns your notes or a CRM export into one filled settings block for the other skills.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a process doc or a
 CRM export, and it returns one filled `gtm_context` block: your pipeline stages, stale threshold, size
 bands, lead sources, owners and key definitions. Set them once, then paste them into the CONFIG of
