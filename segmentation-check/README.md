@@ -1,5 +1,7 @@
 # Segmentation Check
 
+> **Goal:** Checks that record size fits your size bands and is owned by the right people.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of your companies,
 accounts or leads, state your size bands and who covers each one, and it shows which records have no
 size, which sizes fall outside every band, which records have no owner, which owners are not listed for
