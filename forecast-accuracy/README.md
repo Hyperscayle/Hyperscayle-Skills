@@ -1,5 +1,7 @@
 # Forecast Accuracy
 
+> **Goal:** Compares what each rep forecast with what closed.
+
 Every quarter the team commits a number. Every quarter the real number lands somewhere else. Nobody
 checks how far off it was, so the same reps miss the same way and the roll-up still gets trusted.
 
