@@ -1,5 +1,7 @@
 # Two-System Sync Compare
 
+> **Goal:** Compares the same records across two systems.
+
 When two systems are supposed to stay in sync, each one looks fine on its own. The trouble sits
 on the seam: a contact in one tool and not the other, an owner that changed on one side, a phone
 number that exists in only one place.
