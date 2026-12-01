@@ -1,5 +1,7 @@
 # Attribution Completeness Check
 
+> **Goal:** Checks how complete source attribution is on records.
+
 A free Claude skill from Hyperscayle. Give it a contact, lead or company export and it tells you how
 complete your source attribution is: which records have no source, which carry a placeholder like
 `Unknown`, which have a source but no campaign or medium detail, and which use a source your team
