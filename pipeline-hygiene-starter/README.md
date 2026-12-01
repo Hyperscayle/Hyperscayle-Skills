@@ -1,5 +1,7 @@
 # Pipeline Hygiene Starter
 
+> **Goal:** Flags open deals with past close dates, no activity, missing fields or no contacts.
+
 Your forecast is only as good as the deals behind it. Past close dates, deals nobody has touched
 in weeks, missing amounts: they pile up quietly and make every pipeline review harder than it
 needs to be.
