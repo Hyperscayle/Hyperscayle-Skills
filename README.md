@@ -46,6 +46,7 @@ act as tests.
 | [territory-capacity-planning](territory-capacity-planning) | Writes your territory and capacity rules down in one place: territories, how accounts are assigned, limits per rep, who owns the plan and how it changes. |
 | [quota-comp-sanity-check](quota-comp-sanity-check) | Writes your quota and comp rules down in one place: how quota is measured and set, the comp structure, who owns the plan and how it changes. |
 | [renewals-expansion-ops](renewals-expansion-ops) | Writes your renewal and expansion rules down in one place: who owns renewals, when renewal work starts, what counts as expansion, how deals are handed off and the renewal terms. |
+| [deal-desk-basics](deal-desk-basics) | Writes your deal desk rules down in one place: who runs the deal desk, what sends a deal to it, who approves what, the discount rule, the rule for non-standard terms and the expected turnaround. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
