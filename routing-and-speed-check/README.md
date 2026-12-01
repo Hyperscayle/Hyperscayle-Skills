@@ -1,5 +1,7 @@
 # Routing and Speed Check
 
+> **Goal:** Finds routing and response speed problems.
+
 A lead that waits for an owner, or sits with an owner and never gets a first touch, is a lead
 you paid for and lost. These delays rarely show up in a dashboard average. They show up as
 individual records, and each one belongs to a person.
