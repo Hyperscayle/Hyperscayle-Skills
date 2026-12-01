@@ -1,5 +1,7 @@
 # CRM Migration Plan
 
+> **Goal:** Writes your CRM migration down in one place: systems, objects, cutover date, checks and rollback.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a project plan or a
 CRM export, and it returns one filled `crm_migration_plan` block: the source and target systems, each
 object being moved with how it maps and who owns it, the cutover date, how the move will be checked and
