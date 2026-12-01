@@ -1,5 +1,7 @@
 # Reporting Gap Finder
 
+> **Goal:** Audits a report inventory.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share a list of your CRM reports, and
 it shows which are orphaned, stale, undocumented or duplicated, and which topics have no report at
 all. Six checks, plain pass or flag, one line per report.
