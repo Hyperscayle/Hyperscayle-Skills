@@ -1,5 +1,7 @@
 # Field Mapping Check
 
+> **Goal:** Audits a field mapping sheet for a migration or integration.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share a field mapping sheet for a CRM
 migration or integration, and it checks the sheet before any data moves. Five checks, plain pass or
 flag, one line per mapping row.
