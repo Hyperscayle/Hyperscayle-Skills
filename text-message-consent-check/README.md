@@ -1,5 +1,7 @@
 # Text Message Consent Check
 
+> **Goal:** Checks text message consent records.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of your contacts or
 leads, and it shows who has a phone number and no text consent record, who is marked as consented with
 no date, who opted out but is still marked as consented, whose consent record is old, and which status
