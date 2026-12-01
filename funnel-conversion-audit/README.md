@@ -1,5 +1,7 @@
 # Funnel Conversion Audit
 
+> **Goal:** Checks stage to stage conversion, owners against the team.
+
 Most funnel reports give you one conversion number per stage. That number hides the person
 dragging it down, the stage nobody records, and the records too young to have converted yet.
 
