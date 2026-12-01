@@ -1,5 +1,7 @@
 # Products Not Owned
 
+> **Goal:** Finds accounts missing products from a catalog you state.
+
 Most CRMs record what each client account bought, but nobody lists what each account does not own.
 Cross-sell gaps stay hidden until someone builds the list by hand.
 
