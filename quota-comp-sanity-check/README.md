@@ -1,5 +1,7 @@
 # Quota and Comp Sanity Check
 
+> **Goal:** Writes your quota and comp rules down in one place: how quota is measured and set, the comp structure, who owns the plan and how it changes.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a plan document or
 a quota export, and it returns one filled `quota_comp_plan` block: how quota is measured, how it is set,
 the comp structure, who owns the plan, how it is changed and how often it is reviewed. It writes your
