@@ -1,5 +1,7 @@
 # Draft Check Against a Brief
 
+> **Goal:** Checks a written draft against a brief you state.
+
 A draft can read well and still miss the point: a promised answer left out, a banned phrase left in,
 a price nobody approved. Reading it again by eye misses these.
 
