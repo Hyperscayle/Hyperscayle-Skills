@@ -1,5 +1,7 @@
 # Property Cleanup List
 
+> **Goal:** Finds clutter in a CRM property list.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of your CRM property
 list (or custom fields), and it shows which properties no records use, which names look like
 duplicates, which have no description, which names look temporary, and which nobody has edited for a
