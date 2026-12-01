@@ -1,5 +1,7 @@
 # Win-Loss and Revival
 
+> **Goal:** Writes your win-loss approach down in one place: closed-lost reasons, review, client interviews, revival rule, owner and cadence.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a planning document or
 a deal export, and it returns one filled `win_loss_plan` block: the closed-lost reasons you use, how lost
 deals are reviewed, how clients are interviewed, the rule for reviving lost deals, who owns it and how
