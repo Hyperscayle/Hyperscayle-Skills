@@ -1,5 +1,7 @@
 # Account Risk Flags
 
+> **Goal:** Flags accounts that may be at risk of leaving, grouped by owner.
+
 Clients rarely leave without a sign. The renewal gets close and nobody has called in two months.
 Usage falls off. Support tickets pile up. Only one person at the account has ever heard from you.
 Each sign sits in a different system, so nobody sees them together.
