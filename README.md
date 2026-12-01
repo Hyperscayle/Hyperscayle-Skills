@@ -37,6 +37,7 @@ act as tests.
 | [lead-source-audit](lead-source-audit) | Finds blank, placeholder and off-list lead sources |
 | [lifecycle-leak-finder](lifecycle-leak-finder) | Finds lifecycle stage problems |
 | [lifecycle-stage-design](lifecycle-stage-design) | Writes your lifecycle stages, definitions and entry and exit rules down in one place |
+| [lead-routing-design](lead-routing-design) | Writes your lead routing rules, default owner and reassignment rules down in one place |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
