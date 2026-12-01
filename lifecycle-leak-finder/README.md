@@ -1,5 +1,7 @@
 # Lifecycle Leak Finder
 
+> **Goal:** Finds lifecycle stage problems.
+
 A lead that stalls in one stage, skips a stage, or slides backwards quietly breaks your funnel
 reports. Every conversion rate and speed number you show leadership depends on those stage dates
 being right.
