@@ -1,5 +1,7 @@
 # Score Sanity Check
 
+> **Goal:** Checks that scores match stages.
+
 A lead score only helps if people can trust it. When a 92 sits in Prospecting, a 7 sits in Closed
 Won, or half the database shares the same score, reps stop believing the number and routing,
 reporting and handoffs follow suit.
