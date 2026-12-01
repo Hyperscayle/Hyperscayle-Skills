@@ -53,6 +53,7 @@ act as tests.
 | [annual-revenue-planning](annual-revenue-planning) | Writes down your annual and revenue planning as you state it: planning period, revenue target, planning assumptions, planning process, plan owners and named deal types, plus the deal types that appear in a deal export. |
 | [operating-cadence-board-reporting](operating-cadence-board-reporting) | Writes down your operating cadence and board reporting as you state it: operating cadence, board reporting, review meetings, report owners, metrics reported and named forecast categories, plus the forecast categories that appear in a deal export. |
 | [tech-stack-data-governance](tech-stack-data-governance) | Writes down your tech stack and data governance as you state them: systems in use, system owners, data standards, data owners, change approval, plus the deal types that appear in a deal export. |
+| [change-management-revops-org](change-management-revops-org) | Writes down your change management and RevOps org design as you state them: summary, RevOps structure, roles and responsibilities, reporting lines, team sizes, change process, change communication, dependencies, plus the teams that appear in a deal export. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
