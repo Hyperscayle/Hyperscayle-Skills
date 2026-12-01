@@ -1,0 +1,9 @@
+Record ID,Deal Name,Deal Stage,Deal owner,Original Source,Amount
+D-001,Alpha,Qualify,Dana Ortiz,Website,12000
+D-002,Bravo,Proposal,Marcus Bell,Referral,30000
+D-003,Charlie,qualify,Dana Ortiz,Event,8000
+D-004,Delta,Closed Won,Priya Nair,Website,45000
+D-005,Echo,Discovery,Marcus Bell,,9000
+D-006,Foxtrot,,Priya Nair,Outbound,15000
+D-007,Golf,Closed Lost,,Referral,22000
+D-008,Hotel,Proposal,Dana Ortiz,Website,18000

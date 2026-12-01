@@ -48,6 +48,7 @@ act as tests.
 | [segment-rule-check](segment-rule-check) | Audits segments and lists |
 | [segmentation-check](segmentation-check) | Checks that record size fits your size bands and is owned by the right people |
 | [send-list-hygiene](send-list-hygiene) | Cleans an email send list before you send |
+| [shared-gtm-context](shared-gtm-context) | Turns your notes or a CRM export into one filled settings block for the other skills |
 | [single-deal-inspection](single-deal-inspection) | Inspects one named deal |
 | [stage-and-status-match](stage-and-status-match) | Finds records whose status does not fit their stage |
 | [stale-engagement-check](stale-engagement-check) | Finds people who have gone quiet |
