@@ -1,5 +1,7 @@
 # Lead Source Audit
 
+> **Goal:** Finds blank, placeholder and off-list lead sources.
+
 If "Paid Search", "paid search" and "Paid-Search" all sit in your source field, your channel report
 splits one channel into three. Blank and "Unknown" values hide the rest. Every decision made from
 source data is only as good as the field behind it.
