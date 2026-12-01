@@ -1,5 +1,7 @@
 # Deal Warning Signs
 
+> **Goal:** Flags common warning signs on open deals.
+
 Most deals that slip show it early. One contact on a late stage deal. No next step written down.
 No meeting in a month. A close date two weeks out on a deal that has not been scoped. None of these
 mean a deal is lost, and all of them mean someone should open it.
