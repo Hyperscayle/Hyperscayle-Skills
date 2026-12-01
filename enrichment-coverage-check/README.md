@@ -1,5 +1,7 @@
 # Enrichment Coverage Check
 
+> **Goal:** Checks how well records are enriched.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of your contacts,
 companies or leads, and it shows which records have blank enrichment fields, which hold placeholder
 values like n/a or unknown, which fields are filled in on too few records, which enrichment has gone
