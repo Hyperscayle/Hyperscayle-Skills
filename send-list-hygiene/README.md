@@ -1,5 +1,7 @@
 # Send List Hygiene
 
+> **Goal:** Cleans an email send list before you send.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of an email send
 list, and it shows which contacts have an invalid address, a duplicate, a shared inbox like info@, a
 suppressed status, or no first name. Five checks, plain pass or flag, one line per contact.
