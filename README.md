@@ -17,6 +17,58 @@ Every folder has its own `README.md` with export steps for HubSpot and Salesforc
 Pardot where leads, source, score, engagement, sends or consent are involved), plus `examples/` that
 act as tests.
 
+## Start here
+
+There are a lot of folders. Try these four first, each on material you already have:
+
+| Try this | When you have | Why start here |
+|---|---|---|
+| [pipeline-hygiene-starter](pipeline-hygiene-starter) | A deal export | Five plain pass or flag checks on open deals. The quickest way to see how a skill works. |
+| [duplicate-records-finder](duplicate-records-finder) | A contact or company export | Finds likely duplicates. Easy to check by eye against records you know. |
+| [forecast-accuracy](forecast-accuracy) | A forecast history | Compares what each rep forecast with what closed. Easy to check against numbers you know. |
+| [shared-gtm-context](shared-gtm-context) | Your own notes or an export | Writes your go-to-market context down in one place. Shows how the "write it down" skills work. |
+
+Run one, then compare the output to what you already know is true. If it matches, you can trust it on
+the next export. If it does not, the skill's `examples/` folder shows what it is meant to return.
+
+## Skills and workflows
+
+These are skills, not workflows. The difference matters when you decide what to adopt.
+
+| | Skill (this repo) | Workflow (the full Scaylr version) |
+|---|---|---|
+| What it is | Instructions Claude follows on material you hand it | A process that runs on its own |
+| Runs | When you ask | On a schedule or a trigger |
+| Touches your CRM | No. It reads the file you give it | Yes, through a connection you set up |
+| Fixes anything | No. It reports | Can route, alert and update, depending on setup |
+| Gives you | A snapshot | A steady view over time |
+
+Start with skills. Move to a workflow when you notice you are running the same skill every week.
+
+## What happens to your data
+
+- A skill reads only what you paste or upload. It has no connection to HubSpot, Salesforce or any
+  other system.
+- It changes nothing in your CRM, sends nothing and stores nothing for us. Hyperscayle does not
+  receive your files.
+- Your file goes to Claude, so your own Claude plan and settings decide how it is handled. Check
+  them before you share client or deal data. Remove columns you do not need first.
+- The "write it down" skills copy what you state and leave out logins, keys, tokens, email
+  addresses, phone numbers and individual names.
+- Every value in a report comes from your file or notes. Gaps and conflicts are marked, not filled.
+  Nothing is scored, and no skill gives advice.
+- Try a skill on a small sample export before you run it on the full one.
+
+## Column names
+
+Each skill's CONFIG block holds the column names it looks for. The `platform` setting loads the usual
+names for HubSpot, Salesforce, Marketo or Pardot. These are basics, a starting point. We have not
+checked them against every account.
+
+Column names differ between instances, because teams rename and add properties. Before you rely on a
+skill, open your own export, compare its headers to the CONFIG block and rename any that differ. If a
+header cannot be matched, the skill asks or skips that check and says so. It does not guess.
+
 ## Skills
 
 | Skill | What it does |
