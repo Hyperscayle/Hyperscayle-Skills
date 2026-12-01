@@ -1,5 +1,7 @@
 # Stage and Status Match
 
+> **Goal:** Finds records whose status does not fit their stage.
+
 When a record's stage says one thing and its status says another, reports disagree and nobody
 knows which field to trust. A deal sitting in Prospecting with a status of Won, or a Closed Won
 deal with no closed date, is a data problem waiting to reach the forecast.
