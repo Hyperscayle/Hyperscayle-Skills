@@ -1,5 +1,7 @@
 # Renewals and Expansion Ops
 
+> **Goal:** Writes your renewal and expansion rules down in one place: who owns renewals, when renewal work starts, what counts as expansion, how deals are handed off and the renewal terms.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a renewals document or
 a deal export, and it returns one filled `renewal_expansion_plan` block: who owns renewals, when renewal
 work starts, what counts as expansion, how a deal is handed off, the renewal terms and how often the
