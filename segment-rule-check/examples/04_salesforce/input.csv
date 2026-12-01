@@ -1,0 +1,8 @@
+List View Name,Created By,Filter Criteria,Last Modified Date
+All Open Opportunities,Ana Cruz,Stage != Closed,2026-10-12
+My Hot Leads,,Rating = Hot,2026-09-30
+Stale Accounts,Ben Ortiz,,2026-08-14
+Open Opps,Ben Ortiz,stage  != closed,2026-10-01
+Renewals Next Quarter,Cara Lim,Renewal Date = NEXT_QUARTER,2024-12-01
+Partner Contacts,Cara Lim,Type = Partner,
+Pipeline Review,Dev Shah,Amount > 50000,2027-01-05

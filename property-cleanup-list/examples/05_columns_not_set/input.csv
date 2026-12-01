@@ -1,0 +1,6 @@
+"Property Name","Description"
+"lead_score","Score from 0 to 100"
+"job_title","Job title as given"
+"Job Title","Job title from enrichment"
+"temp_import_flag",""
+"region","Sales region"

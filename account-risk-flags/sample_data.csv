@@ -1,0 +1,47 @@
+Account Name,Owner,Status,Renewal Date,Last Contact Date,Contact Count,Open Tickets,Usage Last 30 Days,Usage Prior 30 Days
+Acme Co,Dana Cole,Active,2027-01-27,2026-11-22,2,2,551,1800
+Birch Group,Eli Park,Active,2027-08-10,2026-11-10,3,3,630,1100
+Cedar Ltd,Fay Reed,Active,2027-08-18,2026-09-29,5,3,420,400
+Delta Partners,Gus Lane,Active,2027-09-12,2026-11-13,5,1,543,500
+Ember Systems,Hana Moss,Active,2026-11-30,2026-11-21,1,5,1896,1800
+Fern Co,Dana Cole,Active,2027-06-03,2026-11-18,3,2,319,300
+Gale Group,Eli Park,Active,2027-03-02,2026-11-11,3,4,572,700
+Hill Ltd,Fay Reed,Active,2026-12-06,2026-10-22,3,3,1935,1700
+Iris Partners,Gus Lane,At Risk,2027-06-15,2026-11-06,1,0,1477,1500
+Jade Systems,Hana Moss,Active,2027-07-22,2026-11-03,2,2,762,1900
+Knoll Co,Dana Cole,Active,2027-09-18,2026-10-26,2,0,1397,1400
+Lark Group,Eli Park,Active,2027-01-15,2026-11-05,4,3,594,500
+Maple Ltd,Fay Reed,Active,2027-02-23,2026-10-17,2,3,1117,1100
+Nest Partners,Gus Lane,Active,2027-01-02,2026-11-09,3,1,2280,2000
+Oak Systems,Hana Moss,Active,2026-12-27,2026-11-11,1,2,1243,1100
+Pine Co,Dana Cole,Active,2027-04-08,2026-11-01,4,7,671,800
+Quill Group,Eli Park,Active,2027-05-28,2026-11-01,3,8,167,400
+Rue Ltd,Fay Reed,Active,2027-06-06,2026-10-19,2,1,1513,1700
+Sage Partners,Gus Lane,Active,2027-02-04,2026-11-02,5,3,663,600
+Tide Systems,Hana Moss,Active,2026-12-19,2026-11-03,0,1,396,1200
+Umber Co,Dana Cole,Active,2026-12-02,2026-11-10,2,1,1731,1600
+Vale Group,Eli Park,Active,2026-12-21,2026-11-06,2,3,454,400
+Wren Ltd,Fay Reed,Active,2027-06-29,2026-10-12,5,1,819,1000
+Yarn Partners,Gus Lane,Active,2027-02-12,2026-10-28,5,5,443,400
+Zinc Systems,Hana Moss,Active,2027-03-06,2026-11-10,0,1,605,700
+Amber Co,Dana Cole,Active,2027-08-08,2026-11-01,1,6,1871,1600
+Bolt Group,Eli Park,At Risk,2027-01-14,2026-11-15,5,0,1450,1500
+Coral Ltd,Fay Reed,Active,2027-02-06,2026-10-26,1,1,373,400
+Dune Partners,Gus Lane,Active,2027-04-27,2026-11-17,3,0,456,500
+Echo Systems,Hana Moss,Active,2027-01-14,2026-11-12,0,1,1886,1900
+Flint Co,Dana Cole,Active,2027-08-09,2026-11-12,3,8,735,700
+Grove Group,Eli Park,At Risk,2027-06-26,2026-11-05,5,4,959,1000
+Haze Ltd,Fay Reed,Active,2027-05-18,2026-10-01,2,1,962,900
+Ivy Partners,Gus Lane,At Risk,2027-08-01,2026-10-30,2,3,944,800
+Jet Systems,Hana Moss,Active,2027-04-07,2026-11-13,1,6,2135,2000
+Kite Co,Dana Cole,Active,2027-01-07,2026-11-14,4,3,1958,1800
+Lime Group,Eli Park,Active,2027-04-18,2026-11-03,1,2,1338,1200
+Moss Ltd,Fay Reed,Active,2027-04-10,2026-10-27,4,1,1708,1600
+Pioneer Co,Dana Cole,Churned,2026-09-30,2026-08-15,0,6,0,300
+Quasar Ltd,Gus Lane,Inactive,2026-10-15,2026-07-01,1,0,0,200
+Radar Group,,Active,2026-12-15,2026-11-18,2,0,500,520
+Summit Co,Eli Park,Active,TBD,2026-11-10,3,1,400,400
+Tango Ltd,Fay Reed,Active,2027-01-20,2026-11-12,2,x,300,320
+Vortex Ltd,Fay Reed,Active,2026-12-20,2026-09-20,3,1,400,400
+Willow Co,Gus Lane,Active,2026-11-01,2026-11-15,2,0,300,300
+Upland Co,Hana Moss,Active,,,,,,

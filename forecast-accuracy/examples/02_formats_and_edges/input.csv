@@ -1,0 +1,16 @@
+Owner,Period,Forecast Amount,Actual Amount
+amy lee,Q1 2026,"$100,000","$95,000.50"
+amy lee,2026 q2,"€100,000","€ 110,000"
+amy lee,Q3-2026,"£ 100,000",£79999.99
+ben ortiz,2026-q1 ,"50,000", 49000
+ben ortiz,2026-Q2,50000,-100
+ben ortiz,2026-Q3,50000,40000.00
+cy dunn,2026-09-30,10000,10000
+cy dunn,2026-09,10000,10000
+cy dunn,2026-Q1,0,5
+cy dunn,2026-Q2,20000,0
+cy dunn,Q4 2026,x,y
+dee fox,Q4 2026,30000,10000
+dee fox,2026-Q4,30000,12000
+dee fox,2026-Q3,0,abc
+dee fox,2026-Q2,40000,40000

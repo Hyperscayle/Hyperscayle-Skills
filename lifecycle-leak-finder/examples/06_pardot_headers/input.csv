@@ -1,0 +1,7 @@
+Email,Assigned To,Status,Became Lead At,Became MQL At,Became SQL At,Became Opportunity At
+g@example.test,Fay Reed,Lead,2026-11-20,,,
+h@example.test,Fay Reed,Marketing Qualified,2026-10-01,,,
+i@example.test,Gus Hale,Sales Qualified,2026-10-01,2026-10-20,2026-10-15,
+j@example.test,Gus Hale,Opportunity,2026-08-01,2026-08-15,2026-09-01,2026-09-20
+k@example.test,Gus Hale,Disqualified,2026-03-01,,,
+l@example.test,Fay Reed,Marketing Qualified,2026-10-01,2026-11-20,,

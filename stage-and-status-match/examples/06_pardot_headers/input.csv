@@ -1,0 +1,9 @@
+Email,Assigned To,Lifecycle Stage,Lead Status
+ava@example.com,Jo Lane,Lead,Unqualified
+ben@example.com,Jo Lane,Marketing Qualified,Unqualified
+cy@example.com,Jo Lane,Opportunity,Accepted
+di@example.com,Kim Roy,Sales Qualified,Nurture
+ed@example.com,Kim Roy,Customer,Accepted
+flo@example.com,Kim Roy,Lead,Working
+gus@example.com,Pat Dunn,Lead,Nurture
+hal@example.com,Pat Dunn,Customer,Accepted

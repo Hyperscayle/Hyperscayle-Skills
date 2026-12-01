@@ -1,0 +1,7 @@
+"Email","Phone","SMS Consent","SMS Consent Date","SMS Opt Out Date"
+"ray@example.com","555-0601","Granted","2024-02-28",""
+"sue@example.com","555-0602","","",""
+"ted@example.com","555-0603","Granted","2026-08-16","2026-11-14"
+"uma@example.com","555-0604","Granted","2026-10-25",""
+"vic@example.com","555-0605","Granted","yesterday",""
+"wes@example.com","555-0606","Revoked","2026-01-28","2026-11-04"

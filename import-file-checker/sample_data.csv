@@ -1,0 +1,42 @@
+Record Name,Owner,Email,Create Date,Amount,Lifecycle Stage
+Alder Foods,Dana Cole,alder@example.test,2026-01-05,1500,Lead
+Birch Logistics,Dana Cole,birch@example.test,2026-01-12,2500,Customer
+Cobalt Dental,Dana Cole,,2026-01-19,900,Lead
+Dune Analytics,Dana Cole,dune@example.test,2026-01-26,TBD,Lead
+Ember Textiles,Dana Cole,ember@example.test,2026-02-02,4200,Prospect
+Fjord Marine,Dana Cole,fjord@example.test,Q1 2026,1800,Lead
+Garnet Legal,Dana Cole,garnet@example.test,2026-02-16,3100,Customer
+Harbor Clinics,Dana Cole,harbor@example.test,2026-02-23,,Lead
+Ivory Interiors,Eli Park,ivory@example.test,03/02/2026,2200,Lead
+Juniper Health,Eli Park,juniper@example.test,2026-03-09,"$5,400",Customer
+Keystone Rentals,Eli Park,keystone@example.test,2026-03-16,1750,Lead
+Keystone Rentals North,Eli Park,KEYSTONE@example.test,2026-03-17,1750,Lead
+Lumen Optics,Eli Park,lumen@example.test,2026-03-23,6000,Customer
+Maple Credit Union,Eli Park,maple@example.test,2026-03-30,3300,Lead
+Nimbus Cloud,Eli Park,nimbus@example.test,31/03/2026,2800,Lead
+Onyx Aviation,Eli Park,onyx@example.test,2026-04-13,45%,Lead
+Pine Ridge Schools,Fay Reed,pine@example.test,2026-04-20,1200,Lead
+Quartz Capital,Fay Reed,quartz@example.test,2026-04-27,9800,Customer
+Redwood Energy,Fay Reed,redwood@example.test,2026-05-04,7600,Lead
+Sable Security,Fay Reed,,2026-05-11,,
+Tidewater Foods,Fay Reed,tidewater@example.test,2026-05-18,2100,lead
+Umbra Labs,Fay Reed,umbra@example.test,May 25 2026,3900,Lead
+Vireo Pharma,Fay Reed,vireo@example.test,2026-06-01,12000,Customer
+Willow Freight,Fay Reed,willow@example.test,2026-06-08,0,Lead
+Xenon Software,Gus Hale,xenon@example.test,2026-06-15,4400,Lead
+Yarrow Studios,Gus Hale,yarrow@example.test,2026-06-22,2600,Customer
+Zephyr Aero,Gus Hale,zephyr@example.test,2026-06-29,8100,Lead
+Anchor Hotels,Gus Hale,anchor@example.test,2026-07-06,1e4,Lead
+Bluebird Pet Care,Gus Hale,bluebird@example.test,2026-07-13,1300,Lead
+Clover Insurance,Gus Hale,bluebird@example.test,2026-07-20,2900,Customer
+Drift Surf Co,Gus Hale,drift@example.test,2026-07-27,1100,Lead
+Elm Street Bakery,Gus Hale,elm@example.test,2026-08-03,750,Lead
+Falcon Freight,Hana Ito,falcon@example.test,2026-08-10,5200,Customer
+Granite Builders,Hana Ito,granite@example.test,2026-08-17,3600,Lead
+Hollow Oak Brewing,Hana Ito,hollow@example.test,2026-08-24,1950,Lead
+Indigo Print,Hana Ito,indigo@example.test,2026-08-31,2450,Lead
+Jade Wellness,Hana Ito,jade@example.test,2026-09-07,1600,Lead
+Kite Robotics,Hana Ito,kite@example.test,2026-09-14,TBD,Lead
+Larch Timber,Hana Ito,larch@example.test,2026-09-21,3700,Customer
+,Hana Ito,noname@example.test,2026-09-28,1400,Lead
+Mosaic Media,,mosaic@example.test,2026-10-05,2300,Lead

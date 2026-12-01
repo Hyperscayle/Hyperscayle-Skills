@@ -1,0 +1,13 @@
+Source Field,Target API Name,Source Data Type,Target Data Type,Required,Source Length,Target Length
+Company,Account.Name,Text,Text,,80,80
+Notes,Description,Text Area (Long),Text Area,,5000,255
+Phone,Phone,Phone,Phone,,40,40
+Email,Email,Email,Phone,,80,40
+Revenue,AnnualRevenue,Number,Currency,,,
+Active,IsActive__c,Checkbox,Date,,,
+Stage,StageName,Picklist,Date/Time,,,
+Close,CloseDate,Date,Date/Time,,,
+Web1,Website,URL,URL,,255,255
+Web2,Website,URL,URL,,255,255
+,OwnerId,,,TRUE,,
+Misc,Misc__c,Rich Text,Text,,,

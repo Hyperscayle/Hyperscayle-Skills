@@ -1,0 +1,33 @@
+Source Field,Target Field,Source Type,Target Type,Target Required,Source Max Length,Target Max Length
+Company Name,company_name,text,text,,80,80
+Account Number,account_number,text,text,,20,20
+Industry,industry,picklist,picklist,,,
+Annual Revenue,annual_revenue,currency,currency,,,
+Employees,employee_count,number,number,,,
+Website,website,text,text,,2048,255
+Phone,phone,text,text,,40,20
+Fax,,text,,,,
+Billing Street,billing_street,text,text,,255,255
+Billing City,billing_city,text,text,,40,40
+Billing State,billing_state,text,picklist,,20,
+Billing Zip,billing_zip,text,text,,20,10
+Description,description,long text,text,,32000,255
+Created Date,created_at,datetime,date,,,
+Last Modified,modified_at,datetime,datetime,,,
+Do Not Call,do_not_call,boolean,text,,,
+Rating,rating,picklist,number,,,
+Parent Account,parent_id,text,text,,18,18
+Owner,owner_email,text,text,,80,80
+Work Email,email,text,text,,100,100
+Personal Email,email,text,text,,100,100
+Source,lead_source,picklist,picklist,,,
+Source Detail,lead_source_detail,text,text,,100,100
+Region,region,picklist,text,,,
+Segment,segment,text,text,,50,TBD
+Tier,tier,gold,picklist,,,
+Close Probability,probability,number,text,,,
+Renewal Date,renewal_date,date,datetime,,,
+Notes,,long text,,,,
+,account_id,,,yes,,
+,legacy_code,,,no,,
+,,,,,,

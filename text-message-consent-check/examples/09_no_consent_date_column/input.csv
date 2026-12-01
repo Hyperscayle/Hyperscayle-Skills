@@ -1,0 +1,7 @@
+"Email","Mobile Phone","SMS Consent Status","SMS Opt Out Date"
+"dee@example.com","555-0901","Opted in","2026-10-05"
+"eve@example.com","555-0902","Opted in",""
+"fin@example.com","555-0903","Opted out","2026-10-05"
+"gia@example.com","555-0904","Opted in","soon"
+"hux@example.com","555-0905","",""
+"ivo@example.com","555-0906","Maybe","2026-11-14"

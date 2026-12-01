@@ -1,0 +1,14 @@
+Email,First Name,Email Status
+ana@acme.com,Ana,
+info@acme.com,Ben,active
+bad-address,Cara,active
+dan@acme.com,,active
+eve@acme.com,Eve,Unsubscribed
+fay@acme.com,Fay,Bounced
+Fay@Acme.com,Fay,active
+gus@acme.com,Gus,true
+SALES@acme.com,Hal,active
+info-uk@acme.com,Ivy,active
+a@b,Jo,active
+"kim@acme.com; lee@acme.com",Kim,active
+no-reply@acme.com,,Unsubscribed

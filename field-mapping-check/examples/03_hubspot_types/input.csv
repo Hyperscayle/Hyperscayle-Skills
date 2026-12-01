@@ -1,0 +1,11 @@
+Source Property,Target Property,Source Field Type,Target Field Type,Target Required,Source Max Length,Target Max Length
+firstname,firstname,single-line text,single-line text,,50,50
+notes,description,multi-line text,single-line text,,2000,255
+lifecycle,lifecyclestage,dropdown select,number,,,
+optin,hs_marketable,single checkbox,dropdown select,,,
+close,closedate,date picker,single-line text,,,
+source_a,hs_lead_source,single-line text,dropdown select,,,
+source_b,hs_lead_source,single-line text,dropdown select,,,
+,hubspot_owner_id,,,yes,,
+,jobtitle,,,sometimes,,
+amount,amount,number,number,,,

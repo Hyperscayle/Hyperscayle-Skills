@@ -1,0 +1,7 @@
+Email Address,Lead Owner,Lead Status,Lead Date,MQL Date,SQL Date,Opportunity Date
+a@example.test,Dana Cole,Lead,2026-10-01,,,
+b@example.test,Dana Cole,Marketing Qualified,2026-09-01,2026-11-10,,
+c@example.test,Eli Park,Sales Qualified,2026-09-01,,2026-11-01,
+d@example.test,Eli Park,Opportunity,2026-08-01,2026-08-15,2026-09-01,2026-11-10
+e@example.test,Eli Park,Customer,2026-01-01,,,
+f@example.test,Dana Cole,Lead,2026-10-01,2026-11-10,,

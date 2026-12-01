@@ -1,0 +1,11 @@
+Deal Name,Owner,Deal Stage,Amount,Close Date,Contact Count,Next Step,Last Meeting Date
+Alpha,Dana Cole,Proposal,"$45,000",12/10/2026,0,Send quote,"Nov 10, 2026"
+Beta,Dana Cole,negotiation,"€50,000.50","Dec 1, 2026",2,  ,2026-11-02 14:30
+Gamma,Dana Cole,Proposal,£40000,2026-12-12,3,Call,Q4
+Delta,Eli Park,Closed lost,30000,2026-12-01,1,,
+Eps,Eli Park,Discovery,38 000,2026-12-24,,Demo,
+Zeta,Eli Park,Qualified,32000,24 Nov 2026,2,Intro,
+Eta,Fay Reed,Proposal,36000,TBD,1,Call,2026-11-24
+Theta,Fay Reed,Negotiation,-100,2026-12-20,2,Sign,2026-12-01
+,Fay Reed,Proposal,300000,2026-12-20,5,Board,2026-11-20
+Iota,Hana Moss,Discovery,34000,2026-12-08,3.5,Scope,

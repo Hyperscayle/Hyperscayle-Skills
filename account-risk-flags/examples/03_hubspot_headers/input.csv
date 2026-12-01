@@ -1,0 +1,17 @@
+Company name,Company owner,Lifecycle Stage,Renewal Date,Last Contacted,Number of Associated Contacts,Open Tickets,Usage Last 30 Days,Usage Prior 30 Days
+Acme Co,Dana Cole,Active,2026-12-15,2026-11-01,3,1,900,1000
+Birch Ltd,Dana Cole,Active,2026-12-20,2026-10-10,2,0,500,500
+Cedar Inc,Dana Cole,Active,2026-11-10,2026-11-15,3,0,400,400
+Delta LLC,Eli Park,Active,2027-06-30,2026-11-20,2,4,300,300
+Ember Co,Eli Park,Active,2027-03-01,2026-11-18,2,0,600,1000
+Fern Group,Eli Park,At Risk,2027-04-01,2026-11-10,3,2,700,1000
+Gale Corp,Fay Reed,Active,2027-05-01,2026-11-12,1,1,200,210
+Hill Co,Fay Reed,Churned,2026-09-01,2026-08-01,0,9,0,500
+Iris Inc,Fay Reed,Active,,,0,,,
+Jade Ltd,Fay Reed,Active,2026-12-23,,2,0,100,100
+Knoll Co,Dana Cole,Active,2027-02-22,2026-09-01,3,0,800,800
+Lark Co,Eli Park,Active,2027-02-23,2026-09-01,3,0,800,800
+Maple Group,,Active,2026-12-01,2026-11-20,2,0,150,150
+Nest Co,Eli Park,Active,TBD,2026-11-01,x,1,90,90
+Oak Co,Fay Reed,Active,2027-08-01,2026-11-20,2,1,abc,100
+Pine Co,Hana Moss,Active,2027-01-03,2026-10-25,2,3,100,100

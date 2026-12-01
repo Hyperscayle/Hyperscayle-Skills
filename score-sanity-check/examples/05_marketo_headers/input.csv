@@ -1,0 +1,8 @@
+Email Address,Lead Owner,Lead Score,Lifecycle Stage,MQL Date,Last Interesting Moment Date
+a@x.example,Ana Silva,150,Lead,,
+b@x.example,Ana Silva,-20,Customer,,
+c@x.example,Ben Cho,60,Marketing Qualified,2026-10-04,
+d@x.example,Ben Cho,500,Opportunity,2026-09-01,2026-09-03
+e@x.example,Ben Cho,,Lead,,
+f@x.example,Cara Diaz,35,Lead,3 Nov 2026,Email
+g@x.example,Cara Diaz,N/A,Customer,TBD,

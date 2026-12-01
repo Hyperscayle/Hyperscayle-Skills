@@ -1,0 +1,66 @@
+# Hyperscayle Skills
+
+Public skills for Revenue operation members, from Hyperscayle.
+
+Each folder is a standalone Claude skill. Most audit a CRM or marketing automation export (CSV) and
+return a plain pass or flag report. They read the file you give them. They change nothing in your CRM,
+send nothing and give no scores.
+
+## Install
+
+- **Claude.ai or Claude desktop:** zip one skill folder, then go to Settings > Capabilities > Skills and
+  upload it.
+- **Claude Code:** copy a skill folder to `~/.claude/skills/<skill-name>/` (all projects) or
+  `.claude/skills/<skill-name>/` (one project).
+
+Every folder has its own `README.md` with export steps for HubSpot and Salesforce (and Marketo and
+Pardot where leads, source, score, engagement, sends or consent are involved), plus `examples/` that
+act as tests.
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [account-risk-flags](account-risk-flags) | Flags accounts that may be at risk of leaving, grouped by owner |
+| [attribution-completeness-check](attribution-completeness-check) | Checks how complete source attribution is on records |
+| [deal-velocity](deal-velocity) | Flags deals stuck in a stage or open too long |
+| [deal-warning-signs](deal-warning-signs) | Flags common warning signs on open deals |
+| [draft-check-against-brief](draft-check-against-brief) | Checks a written draft against a brief you state |
+| [duplicate-records-finder](duplicate-records-finder) | Finds likely duplicate records |
+| [enrichment-coverage-check](enrichment-coverage-check) | Checks how well records are enriched |
+| [event-follow-up-audit](event-follow-up-audit) | Finds event attendees with no owner or follow-up |
+| [field-mapping-check](field-mapping-check) | Audits a field mapping sheet for a migration or integration |
+| [forecast-accuracy](forecast-accuracy) | Compares what each rep forecast with what closed |
+| [funnel-conversion-audit](funnel-conversion-audit) | Checks stage to stage conversion, owners against the team |
+| [icp-lookalike](icp-lookalike) | Checks companies against an ideal client profile you state |
+| [import-file-checker](import-file-checker) | Checks an export before an import or migration |
+| [lead-source-audit](lead-source-audit) | Finds blank, placeholder and off-list lead sources |
+| [lifecycle-leak-finder](lifecycle-leak-finder) | Finds lifecycle stage problems |
+| [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
+| [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
+| [precall-brief](precall-brief) | Turns your account notes into a one page call brief |
+| [products-not-owned](products-not-owned) | Finds accounts missing products from a catalog you state |
+| [property-cleanup-list](property-cleanup-list) | Finds clutter in a CRM property list |
+| [reporting-gap-finder](reporting-gap-finder) | Audits a report inventory |
+| [routing-and-speed-check](routing-and-speed-check) | Finds routing and response speed problems |
+| [score-sanity-check](score-sanity-check) | Checks that scores match stages |
+| [segment-rule-check](segment-rule-check) | Audits segments and lists |
+| [send-list-hygiene](send-list-hygiene) | Cleans an email send list before you send |
+| [single-deal-inspection](single-deal-inspection) | Inspects one named deal |
+| [stage-and-status-match](stage-and-status-match) | Finds records whose status does not fit their stage |
+| [stale-engagement-check](stale-engagement-check) | Finds people who have gone quiet |
+| [text-message-consent-check](text-message-consent-check) | Checks text message consent records |
+| [two-system-sync-compare](two-system-sync-compare) | Compares the same records across two systems |
+
+Looking for the original Pipeline Hygiene Starter? It lives in its own repository.
+
+## Want this running every month?
+
+These skills give you a one-time snapshot. Scaylr's AI agents for RevOps keep your CRM data clean on a
+schedule, so problems get caught while they are still small.
+
+See how it works: https://hyperscayle.com/what-we-do/scaylr-ai-agents-for-revops
+
+## License
+
+CC BY 4.0. Use it, change it, share it, and credit Hyperscayle. See `LICENSE`.

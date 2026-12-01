@@ -1,0 +1,18 @@
+Source Field,Target Field,Source Type,Target Type,Target Required,Source Max Length,Target Max Length
+Company,company,text,text,,50,50
+Website,website, Text ,TEXT,,2048,"2,048"
+Fax,fax,text,text,,40 chars,40
+Score,score,integer,number,,,
+Tier,tier,gold,silver,,,
+Region,region,text,text,,,
+,,,,,,
+,legacy_id,,,maybe,,
+,tax_id,,,,,
+Rating,rating,number,text,,,
+Industry,industry,picklist,number,,,
+Fax Number, Fax ,text,text,,60,20
+Source Only,,text,text,yes,,
+Notes,notes,long text,text,,100,100
+  ,  ,text,,,,
+Zip,zip,text,text,,10.5,10
+Zip Plus4,zip_plus4,text,text,,010,10

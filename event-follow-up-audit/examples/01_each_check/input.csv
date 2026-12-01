@@ -1,0 +1,10 @@
+Email,Event,Event Date,Attendance,Owner,First Follow-Up
+ana@example.com,Spring Webinar,2026-11-10,Attended,Ben Ortiz,2026-11-11
+bo@example.com,Spring Webinar,2026-11-10,Attended,Ben Ortiz,
+cy@example.com,Spring Webinar,2026-11-10,Attended,,2026-11-12
+di@example.com,Spring Webinar,2026-11-10,Attended,Cara Lim,2026-11-18
+ed@example.com,Spring Webinar,2026-11-10,,Cara Lim,2026-11-11
+flo@example.com,Spring Webinar,2026-11-10,Attended,Ben Ortiz,2026-11-11
+flo@example.com,Spring Webinar,2026-11-10,Attended,Ben Ortiz,2026-11-11
+gus@example.com,Spring Webinar,2026-11-10,No show,Cara Lim,
+hal@example.com,Spring Webinar,2026-11-10,Registered,,

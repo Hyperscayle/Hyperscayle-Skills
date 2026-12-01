@@ -1,0 +1,15 @@
+Segment Name,Owner,Type,Rule,Member Count,Last Edited
+Clean List,Ana Cruz,Dynamic,Rule 1,10,2026-10-01
+Member NA,Ana Cruz,Dynamic,Rule 2,n/a,2026-10-01
+Member Comma,Ana Cruz,Dynamic,Rule 3,"1,200",2026-10-01
+Member Negative,Ana Cruz,Dynamic,Rule 4,-5,2026-10-01
+Member Decimal,Ana Cruz,Dynamic,Rule 5,12.5,2026-10-01
+Member Blank,Ana Cruz,Dynamic,Rule 6,,2026-10-01
+Date Blank,Ana Cruz,Dynamic,Rule 7,5,
+Date Bad Format,Ana Cruz,Dynamic,Rule 8,5,31/12/2026
+Date Not Real,Ana Cruz,Dynamic,Rule 9,5,2026-02-30
+Date Future,Ana Cruz,Dynamic,Rule 10,5,2026-12-01
+Both Bad,,Dynamic,Rule 11,abc,2026-13-01
+,Ana Cruz,Dynamic,Rule 12,5,2026-10-01
+Type Other,Ana Cruz,Other,,5,2026-10-01
+Static Caps,Ana Cruz, STATIC ,,5,2026-10-01

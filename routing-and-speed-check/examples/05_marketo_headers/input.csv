@@ -1,0 +1,7 @@
+Email Address,Lead Owner,Lead Status,Created At,Owner Assigned Date,First Touch Date,Owner Change Count
+a1@example.test,Dana Cole,New,"Nov 20, 2026","Nov 20, 2026","Nov 21, 2026",0
+b2@example.test,Dana Cole,Working,"Nov 10, 2026","Nov 14, 2026","Nov 11, 2026",1
+c3@example.test,,New,"Nov 15, 2026",,,0
+d4@example.test,Eli Park,Working,"Nov 12, 2026","Nov 12, 2026","Nov 18, 2026",0
+e5@example.test,Eli Park,Disqualified,"Sep 1, 2026","Sep 1, 2026","Sep 2, 2026",5
+f6@example.test,Eli Park,Working,"Nov 18, 2026","Nov 18, 2026","Nov 19, 2026",4

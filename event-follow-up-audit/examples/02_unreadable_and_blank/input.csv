@@ -1,0 +1,19 @@
+Email,Event,Event Date,Attendance,Owner,First Follow-Up
+ann@example.com,Autumn Summit,2026-11-01,Attended,Ben Ortiz,2026-11-04
+bob@example.com,Autumn Summit,2026-11-01,Attended,Ben Ortiz,2026-11-05
+cat@example.com,Autumn Summit,2026-11-21,Attended,Cara Lim,
+dan@example.com,Autumn Summit,2026-11-20,Attended,Cara Lim,
+eve@example.com,Autumn Summit,2026-12-05,Attended,Ben Ortiz,
+fay@example.com,Autumn Summit,2026-11-01,Maybe,Ben Ortiz,2026-11-02
+gil@example.com,Autumn Summit,soon,Attended,Cara Lim,2026-11-02
+hui@example.com,Autumn Summit,2026-11-01,Attended,Cara Lim,sent
+ivy@example.com,Autumn Summit,2026-11-01,Attended,Ben Ortiz,2026-12-01
+jon@example.com,Autumn Summit,2026-11-10,Attended,Ben Ortiz,2026-11-08
+kim@example.com,Autumn Summit,,Attended,Ben Ortiz,
+,Autumn Summit,2026-11-01,Attended,Ben Ortiz,2026-11-02
+lee@example.com,,2026-11-01,Attended,Ben Ortiz,2026-11-02
+lee@example.com,  ,2026-11-01,Attended,Ben Ortiz,2026-11-02
+MAX@Example.com,Autumn  Summit,2026-11-01,Attended,Ben Ortiz,2026-11-02
+max@example.com ,autumn summit,2026-11-01,  CHECKED IN ,Ben Ortiz,2026-11-02
+nia@example.com,Autumn Summit,2026-11-01,No-Show,Ben Ortiz,
+oz@example.com,Autumn Summit,2026-02-30,Attended,Cara Lim,2026-11-02

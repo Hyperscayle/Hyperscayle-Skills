@@ -1,0 +1,7 @@
+Email,Contact owner,Phone Number,Company Name
+a@example.test,Dana Cole,555-010-1000,Acme
+A@example.test,Eli Park,,Acme
+b@example.test,Dana Cole,(555) 010-2000,Bolt
+c@example.test,Eli Park,555.010.2000,Bolt
+d@example.test,Eli Park,,Cedar
+e@example.test,,,Delta

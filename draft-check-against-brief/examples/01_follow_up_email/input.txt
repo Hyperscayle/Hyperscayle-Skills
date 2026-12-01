@@ -1,0 +1,23 @@
+BRIEF
+Draft name: Follow up to Dana Ortiz
+Goal: Send the 50 seat quote and ask for a call.
+Audience: Dana Ortiz, VP Ops at Northwind Supply
+Sender: Sam Reyes
+Points to cover:
+- Quote for the 50 seat plan
+- Answer to the SSO question
+- Next step with a date
+Words to avoid: leverage, just checking in, synergy
+Max words: 120
+Required parts: subject line, sign off with the sender's name
+Allowed facts: 50 seat plan, $18,500 per year, Thursday 2026-12-03
+
+DRAFT
+Hi Dana,
+
+Just checking in on the pricing we discussed. Attached is the quote for the 50 seat plan at $18,500 per year, which works out to $1,540 per month. We think it fits your team well.
+
+Let me know when you are free to talk it over. Thursday 2026-12-03 works on our side.
+
+Thanks,
+Sam

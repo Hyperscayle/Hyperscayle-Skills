@@ -1,0 +1,13 @@
+Segment Name,Owner,Type,Rule,Member Count,Last Edited
+Active Trials,Ana Cruz,Dynamic,Lifecycle = Trial,120,2026-10-01
+Webinar Signups,,Dynamic,Source = Webinar,45,2026-09-10
+Event Leads,Ana Cruz,Dynamic,,30,2026-08-01
+Trade Show List,Ana Cruz,Static,,200,2026-07-01
+Newsletter Fans,Ben Ortiz,Dynamic,Subscribed = true,0,2026-06-01
+Old Promo,Ben Ortiz,Dynamic,Campaign = Promo 2023,15,2025-01-10
+Hot Leads,Cara Lim,Dynamic,Score >= 80,60,2026-10-15
+hot  leads,Cara Lim,Dynamic,Score >= 90,20,2026-10-15
+Enterprise Accounts,Cara Lim,Dynamic,Employees > 1000,88,2026-05-05
+Large Companies,Cara Lim,Dynamic, employees  > 1000,88,2026-05-05
+Edge Date,Ana Cruz,Dynamic,Region = EMEA,10,2025-11-24
+Edge Date Plus,Ana Cruz,Dynamic,Region = APAC,10,2025-11-23

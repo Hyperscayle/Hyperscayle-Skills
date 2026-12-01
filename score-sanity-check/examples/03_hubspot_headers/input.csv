@@ -1,0 +1,11 @@
+Email,Contact owner,HubSpot Score,Lifecycle Stage,Became a Sales Qualified Lead Date,Last Contacted
+ana@northwind.example,Ana Silva,95,Lead,,
+ben@fabrikam.example,Ana Silva,40,Marketing Qualified Lead,2026-10-10,2026-10-12
+cy@contoso.example,Ben Cho,15,Customer,,
+dee@tailspin.example,Ben Cho,-4,Subscriber,,
+eve@adatum.example,Ben Cho,300,Opportunity,2026-09-01,
+fay@litware.example,Cara Diaz,60,Other,,
+gus@proseware.example,Cara Diaz,82,Sales Qualified Lead,,
+hal@wingtip.example,Cara Diaz,,Lead,,
+ida@lucerne.example,Cara Diaz,18,Evangelist,2026-06-02,Meeting
+jon@margie.example,Ana Silva,55,,,

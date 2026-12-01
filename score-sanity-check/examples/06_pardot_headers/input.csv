@@ -1,0 +1,8 @@
+Email,Assigned To,Score,Lifecycle Stage
+a@y.example,Dev Rao,120,Lead
+b@y.example,Dev Rao,10,Opportunity
+c@y.example,Dev Rao,-5,Lead
+d@y.example,Eli Moss,50,Customer
+e@y.example,Eli Moss,85,Opportunity
+f@y.example,Eli Moss,0,Customer
+g@y.example,Eli Moss,,Lead

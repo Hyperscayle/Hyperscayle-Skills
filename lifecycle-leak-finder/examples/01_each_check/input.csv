@@ -1,0 +1,15 @@
+Record Name,Owner,Lifecycle Stage,Date Entered Lead,Date Entered Marketing Qualified,Date Entered Sales Qualified,Date Entered Opportunity
+Acme Alpha,Dana Cole,Lead,2026-09-01,,,
+Bright Beta,Dana Cole,Lead,2026-10-26,,,
+Cedar Gamma,Dana Cole,Lead,2026-10-25,,,
+Delta Dune,Eli Park,Sales Qualified,2026-10-01,2026-10-10,2026-11-20,
+Echo Epsilon,Eli Park,Opportunity,2026-09-01,,2026-09-20,2026-11-10
+Foxtrot Finch,Eli Park,Marketing Qualified,2026-11-01,,,
+Golf Gamma,Eli Park,Opportunity,2026-10-01,2026-10-15,2026-10-10,2026-11-15
+Hotel Hawk,Dana Cole,Lead,2026-10-01,2026-11-10,,
+India Iris,Dana Cole,Customer,2026-01-01,,,
+Juliet Jay,Eli Park,Disqualified ,2026-02-01,,,
+Kilo Knox,Fay Reed,Lead,2026-11-20,,,
+Lima Lane,Fay Reed,sales qualified,2026-10-01,2026-11-10,2026-11-10,
+Mike Moon,,Lead,2026-09-15,,,
+,Fay Reed,Lead,2026-11-23,,,

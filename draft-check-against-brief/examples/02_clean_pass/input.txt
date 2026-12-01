@@ -1,0 +1,24 @@
+BRIEF
+Draft name: Renewal reminder to Priya Shah
+Goal: Remind the client their plan renews and ask for confirmation.
+Audience: Priya Shah, Fabrikam
+Sender: Lee Morgan
+Points to cover:
+- Renewal date
+- Ask for confirmation by a date
+Min words: 30
+Max words: 90
+Required parts: subject line, sign off with the sender's name
+Allowed facts: 25 seat plan, 2027-01-15, 2026-12-10
+
+DRAFT
+Subject: Your plan renews on 2027-01-15
+
+Hi Priya,
+
+Your 25 seat plan renews on 2027-01-15. Please confirm by 2026-12-10 that you want to keep it as it is. We will take care of the rest.
+
+If anything has changed on your side, tell us and we will adjust before the renewal date.
+
+Best,
+Lee

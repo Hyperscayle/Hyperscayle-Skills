@@ -1,0 +1,15 @@
+Company Name,Industry,Employees,Country,Annual Revenue
+Alpha One,software,"1,200",united states,"$6,000,000"
+Beta Two,Software,"1,000",USA,"€5,000,000"
+Gamma Three,Healthcare,1,Canada,"£4,999,999.50"
+Delta Four,Software,2.5,Canada,0
+Epsilon Five,Software,1k,Canada,n/a
+Zeta Six,Software,-5,Canada,-1
+Eta Seven,,100,,6000000
+Theta Eight,Financial Services,,Canada,
+Iota Nine,Software Services,100,Canada,6000000
+ example client inc ,Software,100,Canada,6000000
+Kappa Ten,Software,5 0,Canada,6 000 000
+Lambda Eleven,Software,0,Canada,5000000.00
+Same Name,Retail,100,Canada,6000000
+Same Name,Software,100,Canada,6000000

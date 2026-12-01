@@ -1,0 +1,8 @@
+Email,Contact owner,Lifecycle Stage,Became a Lead Date,Became a Marketing Qualified Lead Date,Became a Sales Qualified Lead Date,Became an Opportunity Date
+ava@example.test,Dana Cole,Lead,2026-10-01,,,
+ben@example.test,Dana Cole,Marketing Qualified Lead,2026-09-01,2026-11-10,,
+cam@example.test,Eli Park,Sales Qualified Lead,2026-09-01,,2026-11-01,
+dee@example.test,Eli Park,Opportunity,2026-08-01,2026-08-15,2026-09-01,2026-10-01
+eve@example.test,Eli Park,Customer,2026-01-01,,,
+fay@example.test,Eli Park,Evangelist,2026-01-05,,,
+gus@example.test,,Lead,2026-11-20,,,

@@ -1,0 +1,31 @@
+Segment Name,Owner,Type,Rule,Member Count,Last Edited
+Active Trials,Ana Cruz,Dynamic,Lifecycle = Trial,120,2026-10-01
+MQL Pool,Ana Cruz,Dynamic,Score >= 60 AND Lifecycle = Lead,340,2026-11-02
+Webinar Attendees Q3,Ana Cruz,Dynamic,Attended = Q3 Webinar,88,2026-09-30
+Trade Show 2026,Ana Cruz,Static,,410,2026-06-18
+Newsletter Subscribers,Ben Ortiz,Dynamic,Subscribed = true,2210,2026-11-10
+Newsletter Subs,Ben Ortiz,Dynamic,subscribed = true,2210,2026-11-10
+Promo 2023,Ben Ortiz,Dynamic,Campaign = Promo 2023,0,2024-02-14
+Pipeline Contacts,Ben Ortiz,Dynamic,Has Open Deal = true,515,2026-10-27
+Hot Leads,Cara Lim,Dynamic,Score >= 80,60,2026-10-15
+Hot Leads,Cara Lim,Dynamic,Score >= 90,20,2026-10-15
+Enterprise Accounts,Cara Lim,Dynamic,Employees > 1000,88,2026-05-05
+Large Companies,Cara Lim,Dynamic, employees  > 1000,88,2026-05-05
+Churn Risk,Cara Lim,Dynamic,No Login in 30 days,47,2026-10-01
+Renewals Next 90 Days,Dev Shah,Dynamic,Renewal Date within 90 days,134,2026-11-05
+Partner Contacts,Dev Shah,Static,,260,2025-02-10
+Unowned Event List,,Static,,75,2026-04-04
+Imported Leads May,,Dynamic,,0,2025-05-20
+Lapsed Customers,Dev Shah,Dynamic,Last Purchase > 12 months,180,2025-11-24
+Winback Targets,Dev Shah,Dynamic,Last Purchase > 18 months,95,2025-11-23
+EMEA Leads,Eli Park,Dynamic,Region = EMEA,730,2026-09-15
+APAC Leads,Eli Park,Dynamic,Region = APAC,310,2026-09-15
+Demo Requests,Eli Park,Dynamic,Form = Demo,66,
+Free Tier Users,Eli Park,Dynamic,Plan = Free,n/a,2026-10-19
+Beta Testers,Eli Park,Manual,,32,2026-03-03
+Closed Lost 2025,Ana Cruz,Dynamic,Deal Stage = Closed Lost,141,2026-12-02
+Webinar No Shows,Ben Ortiz,Dynamic,Registered AND NOT Attended,54,2026-08-21
+Cold Accounts,Cara Lim,Other,,19,2026-07-07
+VIP Contacts,Dev Shah,Dynamic,Tier = VIP,12,2026-10-30
+,Eli Park,Dynamic,Rule X,10,2026-10-30
+Product Updates,Eli Park,Dynamic,Opt In = Product Updates,1500,2026-11-15

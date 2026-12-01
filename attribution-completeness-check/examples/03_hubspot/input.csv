@@ -1,0 +1,7 @@
+"Record ID","Email","Original Source","Original Source Drill-Down 1","Original Source Drill-Down 2"
+"101","a@example.test","Organic Search","Google","blog"
+"102","b@example.test","Paid Search","Brand Q4",""
+"103","c@example.test","","",""
+"104","d@example.test","Offline Sources","Import",""
+"105","e@example.test","Email","Nurture 3","newsletter"
+"106","f@example.test","Other","",""

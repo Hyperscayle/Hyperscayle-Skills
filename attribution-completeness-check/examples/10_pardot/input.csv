@@ -1,0 +1,6 @@
+"Id","Email","Source","Campaign","Medium"
+"7001","a@example.test","Paid Search","Brand Q4","cpc"
+"7002","b@example.test","Organic Social","","social"
+"7003","c@example.test","","Brand Q4","cpc"
+"7004","d@example.test","Partner","Reseller Q4",""
+"7005","e@example.test","na","",""

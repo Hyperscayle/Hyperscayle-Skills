@@ -1,0 +1,7 @@
+"Email Address","Mobile Phone Number","SMS Opt-In","SMS Opt-In Date","SMS Opt-Out Date"
+"mia@example.com","555-0501","true","2024-11-19",""
+"ned@example.com","555-0502","","",""
+"ola@example.com","555-0503","true","",""
+"pat@example.com","555-0504","true","2025-07-12","2026-05-08"
+"quin@example.com","555-0505","false","2026-01-28","2026-10-15"
+"","555-0506","true","2026-08-16",""

@@ -1,0 +1,11 @@
+Record Name,Owner,Email,Phone,Company
+Ann Lee,Dana Cole,ann@example.test,(555) 010-1000,Acme Inc
+Anne Lee,Dana Cole,ANN@example.test,,Acme
+Bob Ray,Dana Cole,bob@example.test,555-010-2000,Bolt LLC
+Robert Ray,Eli Park,robert@example.test,+1 555 010 2000,Bolt
+Cy Lo,Eli Park,cy@example.test,555-010-3000,Cedar Co
+Cy Lo,Eli Park,cy.lo@example.test,555-010-3999,Cedar Company
+Di Ox,Fay Reed,di@example.test,12345,Delta
+Ed Pa,Fay Reed,,,Ember
+Fo Qu,,fo@example.test,555-010-4000,Flint
+Ann Lee,Eli Park,ann@example.test,,Other Co

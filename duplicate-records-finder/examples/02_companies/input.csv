@@ -1,0 +1,9 @@
+Company Name,Owner,Domain,Phone
+Acme Inc,Gus Hale,acme.test,555-010-1000
+"ACME, Inc.",Gus Hale,www.acme.test/about,(555) 010-1000
+Bolt LLC,Hana Ito,https://bolt.test,
+Bolt Company,Hana Ito,bolt.test/,555-010-2000
+Cedar Ltd,Hana Ito,cedar.test,
+Cedar Holdings,Hana Ito,cedar-holdings.test,
+Delta Corp,,delta.test,555-010-9000
+Echo Co,Gus Hale,echo.test,555-010-9000

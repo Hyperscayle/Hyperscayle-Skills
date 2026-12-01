@@ -1,0 +1,10 @@
+Email,Contact owner,Lifecycle Stage,Lead Status
+ava@example.com,Jo Lane,Lead,New
+ben@example.com,Jo Lane,Customer,New
+cy@example.com,Jo Lane,Opportunity,Open Deal
+di@example.com,Kim Roy,Subscriber,Connected
+ed@example.com,Kim Roy,Sales Qualified Lead,In Progress
+flo@example.com,Kim Roy,Lead,Attempted to Contact
+gus@example.com,Kim Roy,Partner,Open
+hal@example.com,Pat Dunn,Evangelist,Connected
+ivy@example.com,Pat Dunn,Lead,

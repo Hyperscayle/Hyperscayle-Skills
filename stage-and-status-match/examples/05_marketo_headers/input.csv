@@ -1,0 +1,9 @@
+Email Address,Lead Owner,Lifecycle Stage,Lead Status
+ava@example.com,Jo Lane,Lead,New
+ben@example.com,Jo Lane,Customer,Working
+cy@example.com,Jo Lane,Sales Qualified,Accepted
+di@example.com,Kim Roy,Marketing Qualified,Accepted
+ed@example.com,Kim Roy,Opportunity,Working
+flo@example.com,Kim Roy,Lead,Nurture
+gus@example.com,Pat Dunn,Churned,Working
+hal@example.com,Pat Dunn,,Working

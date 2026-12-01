@@ -1,0 +1,32 @@
+Report Name,Owner,Last Run Date,Description,Dashboard
+Open Pipeline by Stage,Ava Brooks,2026-11-23,Open deals grouped by stage,Sales Overview
+Pipeline Created This Month,Ava Brooks,2026-11-22,New deals by create date,Sales Overview
+Forecast by Rep,Ava Brooks,2026-11-20,Commit and best case by rep,Sales Overview
+Forecast vs Actual,Ben Ortiz,2026-11-01,Prior quarter forecast against closed,Sales Overview
+Win Rate by Rep,Ben Ortiz,2026-10-28,Win rate by owner,Sales Overview
+Win Rate by Source,Ben Ortiz,2026-08-20,Win rate by lead source,
+Deals Closed Won,Ben Ortiz,2026-11-15,Closed won deals this year,Sales Overview
+Deals Lost by Reason,Ben Ortiz,2026-09-10,Closed lost with reason,Sales Overview
+Lead Source Mix,Cara Lim,2026-11-18,Leads by lead source,Marketing
+Lead Volume by Week,Cara Lim,2026-11-21,Lead counts by week,Marketing
+MQL to SQL Conversion,Cara Lim,2026-11-19,,Marketing
+Campaign Spend,Cara Lim,2026-07-15,Spend by campaign,Marketing
+Webinar Attendees,Cara Lim,,Event attendee list,
+Contacts With No Owner,Dan Wu,2026-11-10,Contacts missing an owner,Data Quality
+Duplicate Companies,Dan Wu,2026-11-12,Possible duplicate companies,Data Quality
+Missing Close Dates,Dan Wu,2026-11-23,Open deals with no close date,Data Quality
+Renewals Due 90 Days,Eli Park,2026-11-17,Contracts ending within 90 days,Customer Success
+Renewals Due 90 Days,Eli Park,2026-11-17,Copy for testing,Customer Success
+Customer Health,Eli Park,2026-11-16,Health score by account,Customer Success
+Support Tickets by Account,,2026-11-14,Open tickets,Customer Success
+Onboarding Time,Eli Park,2026-09-30,Days to onboard,Customer Success
+Quarterly Board Pack,,2026-05-01,,
+Executive Summary,Ava Brooks,2026-11-23,Top numbers for the exec team,Sales Overview
+Rep Activity,Ava Brooks,2026-11-22,Calls and emails by rep,Sales Overview
+Territory Map,Dan Wu,2026-11-04,Accounts by territory,Data Quality
+Product Mix,Eli Park,2026-11-09,Products held by account,Customer Success
+Untitled Report,Dan Wu,2026-03-02,,
+"",Ben Ortiz,2026-11-01,Name was deleted,Sales Overview
+Pipeline Coverage,Ava Brooks,2026-11-24,Pipeline against target,Sales Overview
+Stage Duration,Ben Ortiz,not-a-date,Time in stage,Sales Overview
+Source Attribution,Cara Lim,2027-01-05,First touch source,Marketing

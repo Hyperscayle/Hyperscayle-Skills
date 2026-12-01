@@ -1,0 +1,8 @@
+Email,Campaign,Event Date,Status,Assigned To,Last Activity
+ana@example.com,Trade Show Booth,2026-11-10,Attended,Ben Ortiz,2026-11-11
+bo@example.com,Trade Show Booth,2026-11-10,Attended,Ben Ortiz,
+cy@example.com,Trade Show Booth,2026-11-10,Attended,,2026-11-12
+di@example.com,Trade Show Booth,2026-11-10,Attended,Cara Lim,2026-11-18
+ed@example.com,Trade Show Booth,2026-11-10,,Cara Lim,2026-11-11
+flo@example.com,Trade Show Booth,2026-11-10,Attended,Ben Ortiz,2026-11-11
+flo@example.com,Trade Show Booth,2026-11-10,Attended,Ben Ortiz,2026-11-11

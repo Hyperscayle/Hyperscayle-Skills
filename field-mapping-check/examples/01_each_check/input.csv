@@ -1,0 +1,13 @@
+Source Field,Target Field,Source Type,Target Type,Target Required,Source Max Length,Target Max Length
+Company Name,company_name,text,text,,80,80
+Phone,phone,text,text,,40,20
+Annual Revenue,annual_revenue,number,currency,,,
+Website,,text,,,,
+,account_id,,,yes,,
+,region,,,no,,
+Email,email,text,text,,100,100
+Work Email,email,text,text,,100,100
+Created,created_at,datetime,date,,,
+Is Active,is_active,boolean,number,,,
+Notes,description,long text,picklist,,5000,255
+,email,,,yes,,

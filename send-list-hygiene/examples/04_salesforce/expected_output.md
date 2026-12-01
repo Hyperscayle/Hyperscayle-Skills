@@ -1,0 +1,30 @@
+# Send List Report
+
+**Summary**
+- Rows in file: 7
+- Rows checked: 7
+- Rows flagged: 6
+- Rows not checked: 0
+- Checks skipped: None
+
+**Flags by check**
+| Check | Count |
+|---|---|
+| A. Invalid email format | 1 |
+| B. Duplicate | 2 |
+| C. Role address | 1 |
+| D. Suppressed | 1 |
+| E. No first name | 1 |
+
+## Flagged rows
+| Row | Email | First name | Status | Failed checks |
+|---|---|---|---|---|
+| 3 | sales@globex.com | Gus | 0 | C: role address (sales) |
+| 4 | ida@globex.com | Ida | 1 | D: suppressed status (1) |
+| 5 | jay@globex.com | (none) | 0 | E: no first name |
+| 6 | gil@globex.com | Gil | 0 | B: duplicate of row 7 |
+| 7 | gil@globex.com | Gil | 0 | B: duplicate of row 6 |
+| 8 | hana@globex | Hana | 0 | A: invalid email format |
+
+## Rows not checked
+None.

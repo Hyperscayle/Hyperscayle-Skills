@@ -1,0 +1,11 @@
+Record Name,Owner,Email,Create Date
+Acme,Dana Cole,acme@example.test,2026-01-05
+Bolt,Dana Cole,,2026-02-01
+Cedar,Dana Cole,cedar@example.test,TBD
+Delta,Eli Park,dup@example.test,2026-03-01
+Delta Two,Eli Park,DUP@example.test ,2026-03-02
+Ember,Eli Park,ember@example.test,11/03/2026
+Flint,Eli Park,flint@example.test,
+Grove,,grove@example.test,2026-04-01
+Haven,Fay Reed,haven@example.test,31/12/2026
+Iris,Fay Reed,iris@example.test,2026-05-01

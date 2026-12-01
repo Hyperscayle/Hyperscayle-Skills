@@ -1,0 +1,7 @@
+"Email","Mobile Phone Number","SMS Opt-in Status","SMS Consent Date","SMS Opt-out Date"
+"amy@example.com","555-0301","Opted in","2024-06-07",""
+"ben@example.com","555-0302","","",""
+"cat@example.com","555-0303","Opted in","2026-01-28","2026-07-27"
+"dan@example.com","555-0304","Opted in","2026-09-25",""
+"eli@example.com","555-0305","Opted out","2026-05-08","2026-08-26"
+"fay@example.com","555-0306","Subscribed","",""

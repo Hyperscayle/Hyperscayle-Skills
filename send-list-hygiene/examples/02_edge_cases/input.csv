@@ -1,0 +1,19 @@
+Email,First Name,Email Status
+,Zed,active
+  max@acme.com  ,Max,active
+max@acme.com,Max,active
+MAX@ACME.COM,Max,active
+bad@@acme.com,Bo,active
+bad@@acme.com,Bo,active
+@acme.com,Cy,active
+pat@.acme.com,Pat,active
+quin@acme..com,Quin,active
+rae@acme.c,Rae,active
+sam smith@acme.com,Sam,active
+tia@acme.com.,Tia,active
+   ,Uma,active
+vic@acme.com,Vic, Opted Out
+wes@acme.com,Wes,YES
+xan@acme.com,  ,active
+admin@acme.com,Yan,N
+info@acme,Zoe,active

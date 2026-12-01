@@ -1,0 +1,7 @@
+Email,Assigned To,Phone,Company
+g@example.test,Fay Reed,555-010-1000,Acme
+h@example.test,Fay Reed,+1 555 010 1000,Acme
+i@example.test,Gus Hale,555-010-2000,Bolt
+G@example.test,Gus Hale,,Acme
+j@example.test,Gus Hale,,Cedar
+k@example.test,Fay Reed,,Delta
