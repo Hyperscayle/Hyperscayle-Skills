@@ -52,6 +52,7 @@ act as tests.
 | [sales-methodology-qualification](sales-methodology-qualification) | Writes down your sales methodology and qualification gates as you state them: methodology, qualification criteria, stage exit gates, handoff rules, disqualification rules and named stages, plus the stages that appear in a deal export. |
 | [annual-revenue-planning](annual-revenue-planning) | Writes down your annual and revenue planning as you state it: planning period, revenue target, planning assumptions, planning process, plan owners and named deal types, plus the deal types that appear in a deal export. |
 | [operating-cadence-board-reporting](operating-cadence-board-reporting) | Writes down your operating cadence and board reporting as you state it: operating cadence, board reporting, review meetings, report owners, metrics reported and named forecast categories, plus the forecast categories that appear in a deal export. |
+| [tech-stack-data-governance](tech-stack-data-governance) | Writes down your tech stack and data governance as you state them: systems in use, system owners, data standards, data owners, change approval, plus the deal types that appear in a deal export. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |

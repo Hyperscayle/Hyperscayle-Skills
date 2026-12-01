@@ -1,0 +1,1 @@
+Larkfield Software uses HubSpot for its CRM and Slack for team chat. The RevOps lead owns the CRM. Deal records must have an amount and a close date before a deal moves to Proposal. The sales operations manager is responsible for data quality. Changes to CRM fields are approved by the RevOps lead. Our deal types are New Business, Renewal and Upsell.
