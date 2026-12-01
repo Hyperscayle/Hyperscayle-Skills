@@ -1,5 +1,7 @@
 # Import File Checker
 
+> **Goal:** Checks an export before an import or migration.
+
 Most import problems are not found on load day. They are sitting in the file: blank required
 fields, two records with the same email, dates and numbers nobody can read. They turn into rejected
 rows, merged records and broken reports in the new system.
