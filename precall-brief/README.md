@@ -1,5 +1,7 @@
 # Pre-call Brief
 
+> **Goal:** Turns your account notes into a one page call brief.
+
 Most call prep is a scramble through the CRM, an inbox and a few old notes. Things get missed, and
 sometimes a fact gets made up to fill a gap.
 
