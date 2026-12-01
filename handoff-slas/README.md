@@ -1,5 +1,7 @@
 # Handoff SLAs
 
+> **Goal:** Writes your handoffs between teams and their time limits down in one place.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a process doc or a
 CRM export, and it returns one filled `handoff_sla_design` block: each handoff between teams with who
 sends it, who receives it, what triggers it and the time limit, plus what counts as accepted, what
