@@ -1,0 +1,1 @@
+Larkfield Software runs a weekly pipeline review and a monthly business review. The weekly pipeline review is attended by sales managers and the RevOps lead. The board gets a report each quarter. The RevOps lead prepares the board report. The board report covers pipeline coverage and net revenue retention. Our forecast categories are Commit, Best Case and Pipeline.

@@ -1,0 +1,8 @@
+opportunity name,forecast category,amount
+Aster Deal,commit,4000
+Birch Deal,Commit,6000
+Cedar Deal,,7000
+Dale Deal,pipeline,2000
+Elm Deal,Pipeline,3000
+Fir Deal,,1500
+Gale Deal,Omitted,9000
