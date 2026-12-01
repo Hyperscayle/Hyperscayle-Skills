@@ -46,6 +46,7 @@ act as tests.
 | [routing-and-speed-check](routing-and-speed-check) | Finds routing and response speed problems |
 | [score-sanity-check](score-sanity-check) | Checks that scores match stages |
 | [segment-rule-check](segment-rule-check) | Audits segments and lists |
+| [segmentation-check](segmentation-check) | Checks that record size fits your size bands and is owned by the right people |
 | [send-list-hygiene](send-list-hygiene) | Cleans an email send list before you send |
 | [single-deal-inspection](single-deal-inspection) | Inspects one named deal |
 | [stage-and-status-match](stage-and-status-match) | Finds records whose status does not fit their stage |
