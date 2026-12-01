@@ -1,5 +1,7 @@
 # Deal Velocity
 
+> **Goal:** Flags deals stuck in a stage or open too long.
+
 Deals rarely die in one dramatic moment. They sit. A deal that spends five weeks in Proposal is
 telling you something, and a pipeline report that only shows the stage name will not say it.
 
