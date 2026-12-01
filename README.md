@@ -42,6 +42,7 @@ act as tests.
 | [crm-migration-plan](crm-migration-plan) | Writes your CRM migration down in one place: systems, objects, cutover date, checks and rollback |
 | [forecast-method](forecast-method) | Writes your forecast method down in one place: how it is built, cadence, owner, period, categories and coverage target |
 | [win-loss-and-revival](win-loss-and-revival) | Writes your win-loss approach down in one place: closed-lost reasons, review, client interviews, revival rule, owner and cadence |
+| [metrics-dictionary](metrics-dictionary) | Writes your metric definitions down in one place: where they live, how each is calculated, who owns them and how they change. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
