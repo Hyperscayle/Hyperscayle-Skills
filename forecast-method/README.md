@@ -1,5 +1,7 @@
 # Forecast Method
 
+> **Goal:** Writes your forecast method down in one place: how it is built, cadence, owner, period, categories and coverage target.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a planning document or
 a deal export, and it returns one filled `forecast_method` block: how the forecast is built, how often it
 is updated, who owns it, the forecast period, the forecast categories and the pipeline coverage target. It
