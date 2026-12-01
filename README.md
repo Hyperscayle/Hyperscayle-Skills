@@ -40,6 +40,7 @@ act as tests.
 | [lead-routing-design](lead-routing-design) | Writes your lead routing rules, default owner and reassignment rules down in one place |
 | [handoff-slas](handoff-slas) | Writes your handoffs between teams and their time limits down in one place |
 | [crm-migration-plan](crm-migration-plan) | Writes your CRM migration down in one place: systems, objects, cutover date, checks and rollback |
+| [forecast-method](forecast-method) | Writes your forecast method down in one place: how it is built, cadence, owner, period, categories and coverage target |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
