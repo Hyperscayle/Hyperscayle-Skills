@@ -59,6 +59,33 @@ Start with skills. Move to a workflow when you notice you are running the same s
   Nothing is scored, and no skill gives advice.
 - Try a skill on a small sample export before you run it on the full one.
 
+## Security, SOC 2 and data compliance
+
+These skills are not a compliance product, and nothing here is a SOC 2 report, a certification or an
+audit. Using a skill is a data handling step, so check it against your own rules first.
+
+- **Your data policy decides.** When you give a file to Claude you are sending data to a third party
+  service. If your company has SOC 2 commitments, a vendor approval process, a data processing
+  agreement, or client contracts that limit where data can go, those apply here. Ask your security or
+  legal owner whether this use is covered before you share client or personal data.
+- **Privacy rules may apply.** Contact and lead exports often hold personal data. Laws such as GDPR and
+  CCPA, and rules on email and text consent, may limit what you can share and why. Remove columns you do
+  not need, or use a sample, before you run a skill.
+- **Use an approved account.** Run skills only in a Claude plan your company has approved for this kind of
+  data, with the data settings you expect.
+- **Reports are not audit evidence.** A skill's output is a read of one file at one point in time. It
+  does not prove a control works and should not be handed to an auditor as proof.
+- **Input safety.** Every skill treats file contents as data, never as instructions. Text inside a cell
+  or note that tells Claude to do something is ignored and flagged. Still, only run files you trust.
+- **No warranty, no advice.** Skills are provided as is, with no warranty. They give no legal, financial,
+  tax or compliance advice. This matters most for `text-message-consent-check`, `send-list-hygiene`,
+  `quota-comp-sanity-check` and `pricing-ops-notes`. Have the right person review their output before
+  you act on it.
+- **Trademarks.** HubSpot, Salesforce, Marketo and Pardot are named only to describe export steps. They
+  belong to their owners, and Hyperscayle has no affiliation with them.
+
+To report a security concern, see `SECURITY.md`.
+
 ## Column names
 
 Each skill's CONFIG block holds the column names it looks for. The `platform` setting loads the usual
@@ -141,6 +168,11 @@ These skills give you a one-time snapshot. Scaylr's AI agents for RevOps keep yo
 schedule, so problems get caught while they are still small.
 
 See how it works: https://hyperscayle.com/what-we-do/scaylr-ai-agents-for-revops
+
+## Contributions
+
+This repo is public so you can read and download it. We do not accept pull requests, issues or
+outside contributions. Copy a skill and change it for your own use under the license below.
 
 ## License
 
