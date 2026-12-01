@@ -1,5 +1,7 @@
 # Event Follow-Up Audit
 
+> **Goal:** Finds event attendees with no owner or follow-up.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of your event
 attendees or registrants, and it shows who has no owner, no follow-up logged, a late follow-up, a
 duplicate registration, or no attendance status. Five checks, plain pass or flag, one line per
