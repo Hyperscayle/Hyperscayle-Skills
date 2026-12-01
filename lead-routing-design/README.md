@@ -1,5 +1,7 @@
 # Lead Routing Design
 
+> **Goal:** Writes your lead routing rules, default owner and reassignment rules down in one place.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a process doc or a
 CRM export, and it returns one filled `routing_design` block: your routing rules in the order they
 apply, who gets each lead and how, the default owner, what happens when a lead is not worked, and what
