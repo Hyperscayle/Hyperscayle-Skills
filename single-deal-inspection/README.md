@@ -1,5 +1,7 @@
 # Single Deal Inspection
 
+> **Goal:** Inspects one named deal.
+
 A free Claude skill from Hyperscayle. Give it a deal export and the name or ID of one deal. It checks
 that deal alone and shows its own values next to each result: required fields, close date, next step,
 contacts and time in the current stage. It reads the export. It compares nothing with other deals,
