@@ -1,5 +1,7 @@
 # Territory and Capacity Planning
 
+> **Goal:** Writes your territory and capacity rules down in one place: territories, how accounts are assigned, limits per rep, who owns the plan and how it changes.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a planning document or
 an account export, and it returns one filled `territory_plan` block: the territories your team defines,
 how accounts are assigned to them, the capacity rules per rep, who owns the plan, how a territory is
