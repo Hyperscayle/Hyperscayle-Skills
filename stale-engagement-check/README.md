@@ -1,5 +1,7 @@
 # Stale Engagement Check
 
+> **Goal:** Finds people who have gone quiet.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of your contacts or
 leads, and it shows who has gone quiet, who never engaged at all, whose dates are in the wrong order,
 who is quiet with no owner, and who is still marked active while quiet. Five checks, plain pass or
