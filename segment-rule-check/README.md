@@ -1,5 +1,7 @@
 # Segment Rule Check
 
+> **Goal:** Audits segments and lists.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share an export of your CRM segments
 or lists, and it shows which have no owner, no rule, a duplicate name or rule, no members, or no recent
 edit. Six checks, plain pass or flag, one line per segment.
