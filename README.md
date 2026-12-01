@@ -58,6 +58,7 @@ act as tests.
 | [client-success-ops](client-success-ops) | Writes down your client success ops as you state them: summary, sales handoff, health tracking, renewals, expansion, escalation, review cadence, churn reasons, open items, plus the health values that appear in an account export. |
 | [partner-channel-notes](partner-channel-notes) | Writes down your partner and channel notes as you state them: summary, partner onboarding, deal registration, referral handoff, attribution credit, payout process, enablement, partner reviews, open items, plus the partner types that appear in an account export. |
 | [onboarding-ramp-notes](onboarding-ramp-notes) | Writes down your onboarding and sales ramp notes as you state them: summary, new hire onboarding, first week, ramp plan, quota ramp, training, tools and access, milestones, open items, plus the roles that appear in a user export. |
+| [trial-procurement-notes](trial-procurement-notes) | Writes down your trial and procurement notes as you state them: summary, trial process, success criteria, security review, legal review, procurement steps, approvals, timeline, open items, plus the trial statuses that appear in a deal export. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
