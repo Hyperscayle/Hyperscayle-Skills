@@ -38,6 +38,7 @@ act as tests.
 | [lifecycle-leak-finder](lifecycle-leak-finder) | Finds lifecycle stage problems |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
+| [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
 | [precall-brief](precall-brief) | Turns your account notes into a one page call brief |
 | [products-not-owned](products-not-owned) | Finds accounts missing products from a catalog you state |
 | [property-cleanup-list](property-cleanup-list) | Finds clutter in a CRM property list |
@@ -51,8 +52,6 @@ act as tests.
 | [stale-engagement-check](stale-engagement-check) | Finds people who have gone quiet |
 | [text-message-consent-check](text-message-consent-check) | Checks text message consent records |
 | [two-system-sync-compare](two-system-sync-compare) | Compares the same records across two systems |
-
-Looking for the original Pipeline Hygiene Starter? It lives in its own repository.
 
 ## Want this running every month?
 
