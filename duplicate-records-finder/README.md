@@ -1,5 +1,7 @@
 # Duplicate Records Finder
 
+> **Goal:** Finds likely duplicate records.
+
 Two records for the same person split their history, double your counts and send the same email
 twice. They pile up quietly, and nobody wants to find them by scrolling a spreadsheet.
 
