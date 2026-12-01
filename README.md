@@ -1,6 +1,10 @@
 # Hyperscayle Skills
 
-Public skills for Revenue operation members, from Hyperscayle.
+Starter skills for revenue operations teams, from Hyperscayle.
+
+These are starting points and building blocks. Use them as they are, or take one and shape it to fit
+your own process, fields and terms. They are lighter than the full Scaylr agents, which keep your CRM
+data clean on a schedule.
 
 Each folder is a standalone Claude skill. Most audit a CRM or marketing automation export (CSV) and
 return a plain pass or flag report. They read the file you give them. They change nothing in your CRM,
