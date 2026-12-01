@@ -1,5 +1,7 @@
 # Pipeline Coverage and Pacing
 
+> **Goal:** Checks pipeline coverage and pacing against your targets.
+
 "Do we have enough pipeline?" usually gets answered with one team number. That number hides the
 owner with a third of what they need, the quarter held up by one big deal, and the deals nobody can
 count because they have no amount or a close date from last month.
