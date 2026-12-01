@@ -121,7 +121,7 @@ Use this exact structure. Replace the angle brackets. Keep the headings and word
 # Revenue Finance Notes: <company, or Not stated>
 
 **Prepared:** <as_of_date as YYYY-MM-DD>
-**Based on:** <what was shared, for example "pasted notes" or "CSV with 8 rows">
+**Based on:** <what was shared, written as under "Formatting rules">
 
 ## Your revenue finance notes
 ```yaml
@@ -153,6 +153,10 @@ revenue_finance:
 ````
 
 Formatting rules:
+- "Based on" uses only these forms: `pasted notes` (notes or one document, whether pasted or a file),
+  `two pasted documents` (the count written in words for more), `CSV with N rows`, or
+  `pasted notes and CSV with N rows`. N is the number of data rows, header left out. This is the only count
+  the skill writes, and it describes the input, not a value in the record.
 - Keys stay in the order shown. A key with no value is written as `""` for text, or `[]` for a list.
 - `metrics_named` and `metrics_seen` are written A to Z, ignoring case, separated by `", "`.
 - "Where each value came from" has one row per key that has a value, in record order. If no key has a
@@ -164,15 +168,18 @@ Formatting rules:
   is row 1, so the first record is row 2. If there is nothing to list, write `None.`
 - "Does not match" lists each conflict, each extra export name and each spelling merge, in record order. If
   there is nothing to list, write `None.` A conflict is written
-  `- key: Document A says "X". Document B says "Y".` A spelling merge is written
+  `- key: Document A says "X". Document B says "Y".` Documents are called A and B in the order shared, never
+  by title. Two lists that only partly overlap still conflict. A spelling merge is written
   `- key: "Y" in row N differs from "X" only in case. Merged and written as "X".` where "X" is the spelling
   seen first and "Y" is a later one. An extra export name is
   written `- metrics_named: "X" appears in the export and no note names it.`
-- If anything sensitive was left out, add one line after "Does not match" naming the kinds left out, for
-  example `Bank account numbers, logins and individual names in the notes were left out.`
+- If sensitive text in the notes or documents was left out, add one line after "Does not match" naming the
+  kinds left out, for example `Bank account numbers, logins and individual names in the notes were left out.`
+  Fields in an export that are never copied (owner names, amounts) do not trigger this line.
 
-After the report, add one or two plain sentences: how many of the 12 values were filled and how many were
-left blank. Say plainly that the record only restates what was shared and recommends nothing.
+After the report, outside it, add one or two plain sentences: how many of the 12 values were filled and how
+many were left blank. If none were filled, write `None of the 12 values were filled. All 12 were left blank.`
+Say plainly that the record only restates what was shared and recommends nothing.
 
 Then always end with this section, word for word:
 
