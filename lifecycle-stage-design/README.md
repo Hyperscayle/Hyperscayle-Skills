@@ -1,5 +1,7 @@
 # Lifecycle Stage Design
 
+> **Goal:** Writes your lifecycle stages, definitions and entry and exit rules down in one place.
+
 A free Claude skill from [Hyperscayle](https://hyperscayle.com). Share your notes, a process doc or a
 CRM export, and it returns one filled `lifecycle_design` block: your lifecycle stages, what each one
 means, how a record enters and leaves it, who owns it, and how you handle backward moves, recycling and
