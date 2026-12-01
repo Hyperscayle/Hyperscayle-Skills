@@ -61,6 +61,7 @@ act as tests.
 | [trial-procurement-notes](trial-procurement-notes) | Writes down your trial and procurement notes as you state them: summary, trial process, success criteria, security review, legal review, procurement steps, approvals, timeline, open items, plus the trial statuses that appear in a deal export. |
 | [pricing-ops-notes](pricing-ops-notes) | Writes down your pricing and quoting notes as you state them: summary, pricing model, packaging, quoting process, discount policy, approvals, price changes, renewal pricing, open items, plus the approval statuses named in your notes and those that appear in a quote or deal export. |
 | [outbound-inbound-ops-notes](outbound-inbound-ops-notes) | Writes down your outbound and inbound process from your notes or a lead export, so you can see what is stated, what is missing and what disagrees. |
+| [ai-gtm-call-insights-notes](ai-gtm-call-insights-notes) | Writes down how your team uses AI in go-to-market and call insights from your notes or a call export, so you can see what is stated, what is missing and what disagrees. |
 | [owner-handle-matcher](owner-handle-matcher) | Matches CRM owners to chat handles by email |
 | [pipeline-coverage-and-pacing](pipeline-coverage-and-pacing) | Checks pipeline coverage and pacing against your targets |
 | [pipeline-hygiene-starter](pipeline-hygiene-starter) | Flags open deals with past close dates, no activity, missing fields or no contacts |
